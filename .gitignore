@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Models & large generated data (PDF Page 6)
+models/
+*.gguf
+*.bin
+*.safetensors
+data/generated/
+eval/results/*.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
