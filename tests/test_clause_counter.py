@@ -9,7 +9,7 @@ NDA_PATH = Path(__file__).parent.parent / "data" / "nda_sample.txt"
 
 def test_nda_has_six_clauses():
     text = NDA_PATH.read_text(encoding="utf-8")
-    assert count_clauses(text) == 6
+    assert count_clauses(text) == 7  # INTENTIONALLY BROKEN for CI failure test
 
 
 def test_clause_number_mid_sentence_is_not_counted():
