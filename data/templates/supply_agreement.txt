@@ -1,0 +1,10 @@
+SUPPLY AGREEMENT
+
+This Agreement is made on {effective_date} between {supplier} ("Supplier") and {buyer} ("Buyer").
+
+1. The Supplier shall supply the goods described in Schedule A.
+2. The Buyer shall pay {currency}{amount} within {payment_days} days of invoice.
+3. This Agreement remains in force for {term_years} years from the Effective Date.
+4. Either party may terminate this Agreement with {notice_days} days written notice.
+5. The Supplier liability is limited to {liability_months} months of fees.
+6. This Agreement is governed by the laws of {country}.
