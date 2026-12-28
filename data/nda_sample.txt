@@ -1,0 +1,10 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Agreement is made between Acme Corp ("Disclosing Party") and Beta Ltd ("Receiving Party").
+
+1. Confidential Information means any non-public information shared between the parties.
+2. The Receiving Party shall keep all Confidential Information secret.
+3. The Receiving Party shall not disclose Confidential Information to any third party.
+4. This Agreement remains in force for three (3) years from the Effective Date.
+5. Either party may terminate this Agreement with thirty (30) days written notice.
+6. This Agreement is governed by the laws of Govt of India.
