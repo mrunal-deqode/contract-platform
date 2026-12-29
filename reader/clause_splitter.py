@@ -11,6 +11,11 @@ never a clause (handbook Page 11).
 
 Lettered clauses (a), (b), (i), (ii) inherit the nearest preceding
 numbered clause as parent_id (option (a), decided 2026-12-29).
+
+Preamble: non-empty text before the first clause start is emitted as a
+Clause with number="preamble" so extractors see parties, dates and
+effective dates that sit before clause 1 (handbook Page 4 example,
+step 3: "the rules find the start date, the parties").
 """
 
 from __future__ import annotations
@@ -71,6 +76,25 @@ def split_clauses(document: DocumentText) -> list[Clause]:
             starts.append((idx, m2.group(1), m2.group(2), page_no, True))
 
     clauses: list[Clause] = []
+
+    # Preamble: non-empty text before the first clause start
+    first_start = starts[0][0] if starts else len(raw)
+    preamble_lines = [raw[i][1] for i in range(0, first_start)]
+    preamble_text = "\n".join(preamble_lines).strip()
+    if preamble_text:
+        preamble_page_from = raw[0][0]
+        preamble_page_to = raw[first_start - 1][0] if first_start > 0 else raw[0][0]
+        clauses.append(
+            Clause(
+                number="preamble",
+                title="",
+                text=preamble_text,
+                page_from=preamble_page_from,
+                page_to=preamble_page_to,
+                parent_id=None,
+            )
+        )
+
     last_numbered: str | None = None
     for s_idx, (start_idx, number, first_text, start_page, is_lettered) in enumerate(starts):
         end_idx = starts[s_idx + 1][0] if s_idx + 1 < len(starts) else len(raw)
