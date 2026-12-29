@@ -12,10 +12,12 @@ NDA_PATH = Path(__file__).parent.parent / "data" / "nda_sample.txt"
 def test_nda_splits_into_six_clauses():
     d = TextReader().read(NDA_PATH)
     clauses = split_clauses(d)
-    assert len(clauses) == 6
-    assert [c.number for c in clauses] == ["1", "2", "3", "4", "5", "6"]
+    assert len(clauses) == 7
+    assert [c.number for c in clauses] == ["preamble", "1", "2", "3", "4", "5", "6"]
     assert all(c.page_from == 1 and c.page_to == 1 for c in clauses)
-    assert clauses[0].text.startswith("Confidential Information means")
+    assert clauses[0].number == "preamble"
+    assert "Acme Corp" in clauses[0].text
+    assert clauses[1].text.startswith("Confidential Information means")
 
 
 def test_false_start_mid_sentence_is_not_a_clause():
