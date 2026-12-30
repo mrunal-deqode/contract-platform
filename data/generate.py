@@ -103,7 +103,9 @@ def _value_pool(rng: random.Random) -> dict[str, str]:
     }
 
 
-def _make_contract(rng: random.Random, template_name: str, drop_date: bool = False) -> str:
+def _make_contract(
+    rng: random.Random, template_name: str, drop_date: bool = False
+) -> tuple[str, dict[str, str]]:
     template = (TEMPLATES_DIR / template_name).read_text(encoding="utf-8")
     values = _value_pool(rng)
     text = fill_template(template, values)
@@ -112,7 +114,8 @@ def _make_contract(rng: random.Random, template_name: str, drop_date: bool = Fal
             f"This Agreement is made on {values['effective_date']} between",
             "This Agreement is made between",
         )
-    return text
+        values.pop("effective_date", None)
+    return text, values
 
 
 def main() -> None:
@@ -122,16 +125,18 @@ def main() -> None:
     AMENDED_DIR.mkdir(parents=True, exist_ok=True)
 
     contract_files: list[Path] = []
+    contract_meta: dict[str, dict] = {}
     counter = 0
     for template_name, count in DISTRIBUTION:
         for i in range(count):
             counter += 1
             contract_id = f"C{counter:03d}"
             drop_date = template_name == "difficult_cases.txt" and i == 1
-            text = _make_contract(rng, template_name, drop_date=drop_date)
+            text, values = _make_contract(rng, template_name, drop_date=drop_date)
             path = CONTRACTS_DIR / f"{contract_id}.txt"
             path.write_text(text, encoding="utf-8")
             contract_files.append(path)
+            contract_meta[contract_id] = {"template": template_name, "values": values}
 
     # Amendments: pick 20 of the 60
     amendment_contracts = rng.sample(contract_files, k=min(20, len(contract_files)))
@@ -162,6 +167,11 @@ def main() -> None:
     writer.add_blank_page(width=200, height=200)
     writer.add_blank_page(width=200, height=200)
     writer.write(str(CONTRACTS_DIR / "scan_contract.pdf"))
+
+    import json
+    (OUT_DIR / "values.json").write_text(
+        json.dumps(contract_meta, indent=2, sort_keys=True), encoding="utf-8"
+    )
 
     print(f"Generated {counter} contracts")
     print(f"Generated {len(amendment_contracts)} amendments")

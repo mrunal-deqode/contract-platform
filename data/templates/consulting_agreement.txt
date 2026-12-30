@@ -9,7 +9,7 @@ The Consultant shall provide the consulting services described in Schedule A.
 The Client shall pay {currency}{amount} within {payment_days} days of invoice.
 
 3. Indemnity
-The Consultant shall indemnify the Client against losses up to {indemnity_cap}.
+The Consultant shall indemnify the Client against losses up to {currency}{indemnity_cap}.
 
 4. Liability Limit
 The Consultant liability is limited to {liability_months} months of fees.
