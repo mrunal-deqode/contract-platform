@@ -143,7 +143,7 @@ def test_consulting_agreement_fills_and_extracts():
             "currency": "USD",
             "amount": "150000",
             "payment_days": "30",
-            "indemnity_cap": "USD 500000",
+            "indemnity_cap": "500000",
             "liability_months": "12",
             "term_years": "3",
             "notice_days": "90",
