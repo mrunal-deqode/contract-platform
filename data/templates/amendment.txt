@@ -1,0 +1,12 @@
+AMENDMENT TO CONTRACT
+
+This Amendment is made on {amendment_date} between {party_a} ("Party A") and {party_b} ("Party B") to the contract titled {original_contract_title} ("the Original Contract").
+
+1. Change
+In clause {changed_clause} of the Original Contract, {old_value} is replaced by {new_value}.
+
+2. Effect
+All other terms and conditions of the Original Contract remain unchanged.
+
+3. Governing Law
+This Amendment is governed by the laws of {country}.

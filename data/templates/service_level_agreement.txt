@@ -1,0 +1,24 @@
+SERVICE LEVEL AGREEMENT
+
+This Service Level Agreement is made on {effective_date} between {provider} ("Provider") and {customer} ("Customer").
+
+1. Services
+The Provider shall provide the services described in Schedule A.
+
+2. Service Levels
+The Provider shall maintain {uptime_percent} uptime.
+
+3. Fees
+The Customer shall pay {currency}{amount} within {payment_days} days of invoice.
+
+4. Liability Limit
+The Provider liability is limited to {liability_months} months of fees.
+
+5. Data Protection
+The Provider shall delete personal data within {data_protection_days} days after termination.
+
+6. Termination
+Either party may terminate this Service Level Agreement with {notice_days} days written notice.
+
+7. Governing Law
+This Service Level Agreement is governed by the laws of {country}.

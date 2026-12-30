@@ -1,0 +1,10 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Agreement is made on {effective_date} between {disclosing_party} ("Disclosing Party") and {receiving_party} ("Receiving Party").
+
+1. Confidential Information means {confidential_scope}.
+2. The Receiving Party shall keep all Confidential Information secret.
+3. The Receiving Party shall not disclose Confidential Information to any third party.
+4. This Agreement remains in force for {term_years} years from the Effective Date.
+5. Either party may terminate this Agreement with {notice_days} days written notice.
+6. This Agreement is governed by the laws of {country}.

@@ -64,9 +64,11 @@ _PERIOD_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Currency amount: ISO code or symbol required, then number
+# Currency amount: ISO code or symbol required, then number.
+# \b[A-Z]{3} has left boundary only so GBP250000 (no space) still matches;
+# the right side may be a digit or whitespace.
 _AMOUNT_RE = re.compile(
-    r"(?:(?P<currency_code>\b[A-Z]{3}\b)|(?P<currency_symbol>[£$€]))\s*"
+    r"(?:(?P<currency_code>\b[A-Z]{3})|(?P<currency_symbol>[£$€]))\s*"
     r"(?P<number>\d[\d,]*(?:\.\d+)?)"
 )
 

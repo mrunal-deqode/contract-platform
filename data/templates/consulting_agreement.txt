@@ -1,0 +1,24 @@
+CONSULTING AGREEMENT
+
+This Consulting Agreement is made on {effective_date} between {consultant} ("Consultant") and {client} ("Client").
+
+1. Services
+The Consultant shall provide the consulting services described in Schedule A.
+
+2. Fees
+The Client shall pay {currency}{amount} within {payment_days} days of invoice.
+
+3. Indemnity
+The Consultant shall indemnify the Client against losses up to {indemnity_cap}.
+
+4. Liability Limit
+The Consultant liability is limited to {liability_months} months of fees.
+
+5. Term
+This Consulting Agreement remains in force for {term_years} years from the Effective Date.
+
+6. Termination
+Either party may terminate this Consulting Agreement with {notice_days} days written notice.
+
+7. Governing Law
+This Consulting Agreement is governed by the laws of {country}.
