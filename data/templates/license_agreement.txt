@@ -1,0 +1,24 @@
+LICENSE AGREEMENT
+
+This License Agreement is made on {effective_date} between {licensor} ("Licensor") and {licensee} ("Licensee").
+
+1. License Grant
+The Licensor grants the Licensee a non-exclusive license to use the software described in Schedule A.
+
+2. Fees
+The Licensee shall pay {currency}{amount} within {payment_days} days of invoice.
+
+3. Data Protection
+The Licensee shall ensure personal data is deleted within {data_protection_days} days after termination.
+
+4. Liability Limit
+The Licensor liability is limited to {liability_months} months of fees.
+
+5. Term
+This License Agreement remains in force for {term_years} years from the Effective Date.
+
+6. Termination
+Either party may terminate this License Agreement with {notice_days} days written notice.
+
+7. Governing Law
+This License Agreement is governed by the laws of {country}.

@@ -1,0 +1,24 @@
+PURCHASE ORDER
+
+This Purchase Order is made on {effective_date} between {supplier} ("Supplier") and {buyer} ("Buyer").
+
+1. Order
+The Supplier shall supply the goods described in Schedule A.
+
+2. Fees
+The Buyer shall pay {currency}{amount} within {payment_days} days of invoice.
+
+3. Renewal
+This Purchase Order shall automatically renew for {renewal_years} years unless cancelled.
+
+4. Term
+This Purchase Order remains in force for {term_years} years from the Effective Date.
+
+5. Termination
+Either party may terminate this Purchase Order with {notice_days} days written notice.
+
+6. Service Levels
+The Supplier shall meet the following service level: {service_level}.
+
+7. Governing Law
+This Purchase Order is governed by the laws of {country}.

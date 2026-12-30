@@ -112,3 +112,19 @@ def test_nda_full_extraction():
     assert by_field["notice_days"].clause_number == "5"
     assert by_field["term_years"].value == "3"
     assert by_field["term_years"].clause_number == "4"
+
+
+def test_extract_amount_without_space_between_code_and_number():
+    values = extract_all([_clause("The Client shall pay GBP250000 within 30 days of invoice.")])
+    amounts = [v for v in values if v.field == "amount"]
+    assert len(amounts) == 1
+    assert amounts[0].value == "250000"
+    assert amounts[0].proof == "GBP250000"
+
+
+def test_extract_amount_without_space_with_symbol():
+    values = extract_all([_clause("The Buyer shall pay £50000 on delivery.")])
+    amounts = [v for v in values if v.field == "amount"]
+    assert len(amounts) == 1
+    assert amounts[0].value == "50000"
+    assert amounts[0].proof == "£50000"

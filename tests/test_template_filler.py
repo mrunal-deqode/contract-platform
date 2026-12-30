@@ -36,10 +36,10 @@ def test_fill_real_supply_agreement_template():
         "term_years": "3",
         "notice_days": "60",
         "liability_months": "12",
-        "country": "England and Wales",
+        "country": "India",
     }
     result = fill_template(template, values)
     assert "{" not in result
     assert "Acme Corp" in result
     assert "60" in result
-    assert "England and Wales" in result
+    assert "India" in result

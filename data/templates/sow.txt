@@ -1,0 +1,24 @@
+STATEMENT OF WORK
+
+This Statement of Work is made on {effective_date} between {supplier} ("Contractor") and {buyer} ("Client").
+
+1. Scope
+The Contractor shall deliver {deliverable_count} deliverables as described in Schedule A.
+
+2. Payment
+The Client shall pay {currency}{amount} within {payment_days} days of invoice.
+
+3. Service Levels
+The Contractor shall meet the following service level: {service_level}.
+
+4. Term
+This Statement of Work remains in force for {term_years} years from the Effective Date.
+
+5. Termination
+Either party may terminate this Statement of Work with {notice_days} days written notice.
+
+6. Confidentiality
+The Contractor shall keep all Client information confidential.
+
+7. Governing Law
+This Statement of Work is governed by the laws of {country}.
