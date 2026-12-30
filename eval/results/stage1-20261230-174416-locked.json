@@ -1,0 +1,641 @@
+{
+  "comparison": {
+    "A003": {
+      "changed_detected": true
+    },
+    "A004": {
+      "changed_detected": true
+    },
+    "A007": {
+      "changed_detected": true
+    },
+    "A008": {
+      "changed_detected": true
+    },
+    "A009": {
+      "changed_detected": true
+    },
+    "A011": {
+      "changed_detected": true
+    },
+    "A012": {
+      "changed_detected": true
+    },
+    "A017": {
+      "changed_detected": true
+    },
+    "A018": {
+      "changed_detected": true
+    },
+    "A020": {
+      "changed_detected": true
+    }
+  },
+  "meta": {
+    "contracts_evaluated": 18,
+    "seed": 7,
+    "set": "locked",
+    "timestamp": "2026-12-30T17:44:16"
+  },
+  "overall": {
+    "clause_count_accuracy": 1.0,
+    "clause_number_accuracy": 1.0,
+    "comparison_changed_rate": 1.0,
+    "fields": {
+      "amount": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "date": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "notice_days": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "party": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "term_years": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "proof_validity_rate": 1.0
+  },
+  "per_contract": {
+    "C003": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C004": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C005": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C006": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C007": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C010": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C014": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C021": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C024": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C026": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C027": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C028": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C033": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C035": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C038": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C042": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C053": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "term_years": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    },
+    "C056": {
+      "clause_count_ok": true,
+      "clause_numbers_ok": true,
+      "per_field": {
+        "amount": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "date": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "notice_days": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "party": {
+          "f1": 1.0,
+          "precision": 1.0,
+          "recall": 1.0
+        }
+      },
+      "proof_validity_rate": 1.0
+    }
+  }
+}
