@@ -22,8 +22,8 @@ terms with proof, compares versions, and prepares a review for a person.
 | Stage | Ability |
 |---|---|
 | 0 | Git, repo, tests, CI (done) |
-| 1 | Read contracts, split clauses, extract dates/amounts with proof (current) |
-| 2 | FastAPI: upload, search, compare, login |
+| 1 | Read contracts, split clauses, extract dates/amounts with proof (done) |
+| 2 | FastAPI: upload, search, compare, login (current) |
 | 3 | PySpark: renewals, missing terms, duplicates across all contracts |
 | 4 | GenAI: extract harder terms with source spans |
 | 5 | RAG: find right clause, exception, amendment with sources |
