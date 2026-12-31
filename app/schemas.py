@@ -74,3 +74,15 @@ class DocumentOut(BaseModel):
     values_saved: int
     definitions_saved: int
     values_rejected: int
+
+class ClauseSearchResult(BaseModel):
+    contract_id: int
+    document_id: int
+    version: int
+    clause_id: int
+    number: str
+    title: str | None
+    text: str
+    page_from: int | None
+    page_to: int | None
+
