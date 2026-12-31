@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "name": "login_returns_token",
+      "passed": true
+    },
+    {
+      "name": "create_contract_201",
+      "passed": true
+    },
+    {
+      "name": "upload_nda_v1_extracted",
+      "passed": true
+    },
+    {
+      "name": "upload_nda_v2_version_2",
+      "passed": true
+    },
+    {
+      "name": "search_in_contract_found",
+      "passed": true
+    },
+    {
+      "name": "search_across_contracts_found",
+      "passed": true
+    },
+    {
+      "name": "compare_found_changed",
+      "passed": true
+    },
+    {
+      "name": "create_flag_201_open",
+      "passed": true
+    },
+    {
+      "name": "record_decision_closes_flag",
+      "passed": true
+    },
+    {
+      "name": "scan_pdf_needs_hand_check",
+      "passed": true
+    },
+    {
+      "name": "audit_logs_written",
+      "passed": true
+    },
+    {
+      "name": "flag_closed_in_db",
+      "passed": true
+    }
+  ],
+  "meta": {
+    "flow_checks": 12,
+    "stage": "stage-2",
+    "timestamp": "2026-12-31T15:06:37"
+  },
+  "passed_count": 12,
+  "total": 12
+}
