@@ -32,3 +32,21 @@
 Locked evaluation (18 contracts): clause count 100%, clause number 100%,
 proof validity 100%, comparison changed 100%, field F1 1.00 (amount, date,
 notice_days, party, term_years).
+
+## Stage 2 — FastAPI (upload, search, compare, login)
+
+- #28 FastAPI app skeleton: /health, Pydantic settings, deps (fastapi, uvicorn, pydantic-settings)
+- #29 SQLite + Alembic migrations + 10 core tables + TimestampMixin; *.db gitignored
+- #30 JWT login (pyjwt, argon2-cffi), users table + migration, get_current_user,
+  check_permission, require_roles; SECRET_KEY >=32 bytes default
+- #31 POST /contracts and POST /contracts/{id}/documents: runs the Stage 1
+  pipeline, saves document/clauses (parent_id mapped)/extracted_values (valid
+  only)/definitions, idempotent sha256, versioning, audit log, needs_hand_check
+- #32 Keyword clause search in one contract and across contracts (case-insensitive
+  LIKE with % and _ escaped, permission checked per contract)
+- #33 Compare versions via Stage 1 compare_versions; review flags; human decisions
+  (decided_by from JWT, closes flag); audit logs for compare/flag/decision
+- #40 Stage 2 end-to-end API evaluation (eval/run_stage2.py): 12/12 checks passed
+- #41 docs/decisions/0011-stage-2-summary.md
+- #42 README/CHANGELOG updates
+- #43 tag stage-2-fastapi
