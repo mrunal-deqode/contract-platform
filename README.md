@@ -6,16 +6,15 @@ terms with proof, compares versions, and prepares a review for a person.
 > **This is not legal advice.** The platform never approves, signs, or rejects a
 > contract. A human reviewer makes every decision.
 
-## What it does (Stage 1 — current)
+## What it does (Stage 2 — current)
 
-- Reads contracts from text, PDF, and DOCX behind one common interface
-- Splits clauses for `1.`, `1.1`, `(a)` numbering, with titles and page tracking
-- Extracts periods, amounts, dates, and parties with proof (exact text + span + page)
-- Checks every extracted value against the source text (`proof_ok`)
-- Finds defined terms (`"Term" means ...`)
-- Compares two versions: added, removed, changed, and moved clauses
-- Synthetic evaluation pipeline: deterministic generator, answer key, 70/30 split,
-  evaluation script (locked set: 18 contracts, 100% clause / proof / field F1 / comparison)
+- Stage 1 pipeline: reads text/PDF/DOCX, splits clauses (1., 1.1, (a), titles),
+  extracts periods/amounts/dates/parties with proof, checks proof_ok, finds
+  defined terms, compares versions (added/removed/changed/moved)
+- Stage 2 API (FastAPI): login (JWT), create contract, upload document (runs the
+  Stage 1 pipeline and saves clauses/values/definitions), keyword search in one
+  contract or across contracts, compare two versions, review flags, human decisions,
+  audit log
 
 ## How the system will grow (handbook stages)
 
@@ -24,7 +23,7 @@ terms with proof, compares versions, and prepares a review for a person.
 | 0 | Git, repo, tests, CI (done) |
 | 1 | Read contracts, split clauses, extract dates/amounts with proof (done) |
 | 2 | FastAPI: upload, search, compare, login (current) |
-| 3 | PySpark: renewals, missing terms, duplicates across all contracts |
+| 3 | PySpark: renewals, missing terms, duplicates across all contracts (next) |
 | 4 | GenAI: extract harder terms with source spans |
 | 5 | RAG: find right clause, exception, amendment with sources |
 | 6 | Agents + MCP: prepare review file, wait for human |
@@ -50,12 +49,52 @@ uv sync --locked
 
 # 4. Run the tests
 uv run pytest -v
-Expected: 98 passed.
+Expected: 147 passed.
+
+Run the API (Stage 2)
+bash
+# Apply database migrations (SQLite file contract_platform.db)
+uv run alembic upgrade head
+
+# Start the API locally (auto-reload on code changes)
+uv run uvicorn app.main:app --reload
+Health check: http://127.0.0.1:8000/health
+
+Interactive docs: http://127.0.0.1:8000/docs
+
+Copy .env.example to .env if you want to override settings
+(APP_NAME, ENV, SECRET_KEY, DATABASE_URL).
+
+API endpoints (Stage 2)
+Auth:
+
+POST /auth/login — JSON {email, password} -> bearer token
+
+GET /auth/me — protected; returns current user
+
+Contracts and documents (auth required):
+
+POST /contracts — create a contract
+
+POST /contracts/{id}/documents — multipart upload (.txt/.pdf/.docx); runs the
+Stage 1 pipeline, saves document, clauses, extracted_values, definitions;
+idempotent on same file hash; version increments on new file
+
+Search (auth required):
+
+GET /contracts/{id}/clauses/search?q=... — search within one contract
+
+GET /clauses/search?q=... — search across accessible contracts
+
+Compare and review (auth required):
+
+GET /contracts/{id}/compare?from_version=1&to_version=2 — clause changes
+
+POST /contracts/{id}/flags — create a review flag
+
+POST /flags/{id}/decisions — record a human decision (decided_by from token)
 
 Stage 1 evaluation
-Generate the synthetic dataset (deterministic, SEED=42), build the answer key
-and the 70/30 split, then run the evaluation:
-
 bash
 uv run python -m data.generate
 uv run python -m data.answer_key
@@ -63,7 +102,12 @@ uv run python -m eval.split
 uv run python -m eval.run_stage1 --set dev     # safe: dev set (42 contracts)
 uv run python -m eval.run_stage1 --set locked  # end-of-stage only (18 contracts)
 Results are written to eval/results/stage1-{timestamp}-{set}.json.
-Do not tune on the locked set (handbook Page 8).
+
+Stage 2 evaluation
+bash
+uv run python -m eval.run_stage2
+Drives the full API flow via FastAPI TestClient against a temp SQLite DB and
+checks 12 steps; results in eval/results/stage2-{timestamp}.json.
 
 Project layout
 See docs/architecture.md for the diagram and what each part does.
