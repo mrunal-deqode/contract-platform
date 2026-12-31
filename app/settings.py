@@ -16,7 +16,7 @@ class Settings(BaseSettings):
 
     app_name: str = "Contract Platform"
     env: str = "dev"
-    secret_key: str = "change-me-in-env"  # must be overridden in production
+    secret_key: str = "change-me-in-env-dev-only-use-32-plus-chars-in-prod"  # override in prod
     database_url: str = "sqlite:///./contract_platform.db"
 
 
