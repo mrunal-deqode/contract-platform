@@ -167,3 +167,14 @@ class AuditLog(Base, TimestampMixin):
     arguments_hash: Mapped[str | None] = mapped_column(String(64))
     result: Mapped[str | None] = mapped_column(Text)
     duration_ms: Mapped[int | None] = mapped_column(Integer)
+
+class User(Base, TimestampMixin):
+    """Login user for Stage 2 auth (handbook Page 1: through an API with login)."""
+
+    __tablename__ = "users"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    email: Mapped[str] = mapped_column(String(255), unique=True, index=True, nullable=False)
+    hashed_password: Mapped[str] = mapped_column(String(255), nullable=False)
+    role: Mapped[str] = mapped_column(String(32), default="analyst", nullable=False)
+
