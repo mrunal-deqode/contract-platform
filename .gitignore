@@ -24,3 +24,6 @@ eval/results/*.json
 .DS_Store
 .vscode/
 .idea/
+
+# SQLite database file (generated)
+*.db
